@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Projects</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 48px 16px;
+      font-family: system-ui, sans-serif;
+      background: #14181f;
+      color: #f2f2f2;
+    }
+    main { max-width: 800px; margin: 0 auto; }
+    h1 { margin-top: 0; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      display: block;
+      padding: 20px;
+      border: 2px solid #333c4a;
+      border-radius: 12px;
+      background: #1e242e;
+      color: inherit;
+      text-decoration: none;
+    }
+    .card:hover, .card:focus-visible { border-color: #ff8a3d; }
+    .card h2 { margin: 0 0 8px; color: #ff8a3d; }
+    .card p { margin: 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>My Projects</h1>
+    <div class="grid">
+
+      <!-- One card per project. Copy this block to add another. -->
+      <a class="card" href="/Fox-run/">
+        <h2>🦊 Fox-run</h2>
+        <p>A web-based game. Click to play.</p>
+      </a>
+
+    </div>
+  </main>
+</body>
+</html>
